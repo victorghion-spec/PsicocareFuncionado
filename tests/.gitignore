@@ -1,0 +1,35 @@
+# Resultados de testes
+test-results/**/*
+!test-results/**/.gitkeep
+
+# Arquivos de resultado
+*.png
+*.log
+*.xml
+*.html
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+venv/
+env/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema
+.DS_Store
+Thumbs.db
+
